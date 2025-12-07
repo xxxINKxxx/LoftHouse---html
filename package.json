@@ -1,0 +1,12 @@
+{
+  "name": "lofthouse-html",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build-css": "sass scss/main.scss:css/main.css --no-source-map",
+    "watch-css": "sass --watch scss/main.scss:css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.78.0"
+  }
+}
